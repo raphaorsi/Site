@@ -1,6 +1,6 @@
 # Raphael Orsi Site
 
-This project is now a plain React + Vite landing page with no Base44 dependency.
+This project is a React + Vite landing page configured to run on Cloudflare Workers as a single-page application.
 
 ## Run locally
 
@@ -23,5 +23,22 @@ Vite will print the local URL in the terminal, usually `http://localhost:5173`.
 ```bash
 npm run build
 npm run preview
+npm run deploy
 npm run lint
 ```
+
+## Deploy to Cloudflare Workers
+
+1. Authenticate Wrangler:
+
+```bash
+npx wrangler login
+```
+
+2. Deploy the application:
+
+```bash
+npm run deploy
+```
+
+The Wrangler configuration lives in `wrangler.jsonc` and uses `assets.not_found_handling = "single-page-application"` so client-side routes keep working in production.
