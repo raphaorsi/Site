@@ -2,6 +2,7 @@ import React, { useRef } from 'react';
 import { Button } from "@/components/ui/button";
 import { Heart, Award, Users, Calendar, MessageCircle, Ruler, FileText, ChevronLeft, ChevronRight } from 'lucide-react';
 import { Card, CardContent } from "@/components/ui/card";
+import heroRaphael from "@/assets/hero-raphael.webp";
 
 export default function Home() {
   const whatsappLinks = {
@@ -122,11 +123,10 @@ export default function Home() {
               <div className="absolute inset-0 bg-gradient-to-br from-[#1e2f57]/20 to-transparent rounded-3xl blur-2xl transform rotate-6"></div>
               <div className="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-[#1e2f57]/20">
                 <img 
-                  src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=800&h=1000&fit=crop" 
+                  src={heroRaphael}
                   alt="Nutricionista" 
                   className="w-full h-[600px] object-cover"
                 />
-                {/* Substitua a URL acima pela sua foto */}
               </div>
               <div className="absolute -bottom-6 -right-6 w-32 h-32 bg-[#1e2f57] rounded-full opacity-20"></div>
               <div className="absolute -top-6 -left-6 w-24 h-24 bg-[#1e2f57] rounded-full opacity-20"></div>
